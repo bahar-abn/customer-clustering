@@ -1,0 +1,84 @@
+# محیط مجازی پایتون
+venv/
+env/
+ENV/
+.venv
+.env
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+
+# فایل‌های IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+.DS_Store
+*.iml
+
+# فایل‌های Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.jupyter
+
+# خروجی‌های پروژه
+outputs/figures/*
+outputs/reports/*
+!outputs/figures/.gitkeep
+!outputs/reports/.gitkeep
+
+# فایل‌های داده
+data/processed/*
+!data/processed/.gitkeep
+*.csv
+*.xlsx
+*.xls
+*.db
+
+# فایل‌های لاگ
+*.log
+*.log.*
+
+# فایل‌های موقت
+*.tmp
+*.temp
+*.cache
+*.pid
+*.pid.lock
+
+# فایل‌های پیکربندی محلی
+*.local
+*.local.py
+config.local.py
+
+# فایل‌های حاوی توکن و رمز
+*.key
+*.pem
+*.crt
+.env.*
+secrets.*
+credentials.*
+
+# فایل‌های باینری
+*.pyc
+*.so
+*.dll
+*.dylib
+*.egg-info/
+dist/
+build/
+
+# پوشه‌های نصب
+*.egg
+*.whl
+*.egg-info/
+
+# فایل‌های تست
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
